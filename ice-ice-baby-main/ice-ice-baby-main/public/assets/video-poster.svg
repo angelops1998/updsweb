@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1a"/>
+      <stop offset="50%" style="stop-color:#0d1b2a"/>
+      <stop offset="100%" style="stop-color:#1b263b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#0066ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Fondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  
+  <!-- Partículas de hielo sutiles -->
+  <g opacity="0.03">
+    <circle cx="120" cy="100" r="3" fill="#00d4ff"/>
+    <circle cx="350" cy="180" r="2" fill="#00d4ff"/>
+    <circle cx="580" cy="80" r="4" fill="#00d4ff"/>
+    <circle cx="820" cy="160" r="2" fill="#00d4ff"/>
+    <circle cx="1050" cy="60" r="3" fill="#00d4ff"/>
+    <circle cx="200" cy="520" r="2" fill="#00d4ff"/>
+    <circle cx="450" cy="600" r="3" fill="#00d4ff"/>
+    <circle cx="720" cy="580" r="2" fill="#00d4ff"/>
+    <circle cx="980" cy="540" r="4" fill="#00d4ff"/>
+    <circle cx="1150" cy="650" r="2" fill="#00d4ff"/>
+  </g>
+  
+  <!-- Logo/texto central -->
+  <g transform="translate(640, 360)">
+    <!-- Cubo de hielo isométrico -->
+    <g filter="url(#glow)">
+      <polygon points="0,-50 40,-30 40,30 0,50 -40,30 -40,-30" 
+               fill="url(#accentGrad)" fill-opacity="0.15" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.6"/>
+      <polygon points="0,-50 40,-30 0,50 -40,-30" fill="url(#accentGrad)" fill-opacity="0.2"/>
+      <polygon points="0,-50 -40,-30 0,50 40,-30" fill="url(#accentGrad)" fill-opacity="0.1"/>
+      <line x1="0" y1="-50" x2="0" y2="50" stroke="url(#accentGrad)" stroke-width="1" stroke-opacity="0.4"/>
+      <line x1="-40" y1="-30" x2="40" y2="30" stroke="url(#accentGrad)" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="40" y1="-30" x2="-40" y2="30" stroke="url(#accentGrad)" stroke-width="1" stroke-opacity="0.3"/>
+    </g>
+    
+    <!-- Texto -->
+    <text x="0" y="80" text-anchor="middle" font-family="system-ui, sans-serif" 
+          font-size="28" font-weight="700" fill="url(#accentGrad)" letter-spacing="4">
+      ICE ICE BABY
+    </text>
+    <text x="0" y="115" text-anchor="middle" font-family="system-ui, sans-serif" 
+          font-size="16" font-weight="500" fill="#00d4ff" fill-opacity="0.8" letter-spacing="2">
+      COMPUTER
+    </text>
+    <text x="0" y="150" text-anchor="middle" font-family="system-ui, sans-serif" 
+          font-size="13" fill="#00d4ff" fill-opacity="0.5" letter-spacing="3">
+      VIDEO DE FONDO - PLACEHOLDER
+    </text>
+  </g>
+  
+  <!-- Elementos decorativos esquinas -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.2">
+    <!-- Esquina superior izquierda -->
+    <path d="M60,60 L60,100 M60,60 L100,60"/>
+    <!-- Esquina superior derecha -->
+    <path d="M1220,60 L1220,100 M1220,60 L1180,60"/>
+    <!-- Esquina inferior izquierda -->
+    <path d="M60,660 L60,620 M60,660 L100,660"/>
+    <!-- Esquina inferior derecha -->
+    <path d="M1220,660 L1220,620 M1220,660 L1180,660"/>
+  </g>
+</svg>

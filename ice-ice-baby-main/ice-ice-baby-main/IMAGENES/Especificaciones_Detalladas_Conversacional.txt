@@ -1,0 +1,138 @@
+=============================================================================
+ESPECIFICACIONES DETALLADAS DE COMPONENTES DE HARDWARE
+=============================================================================
+
+1. ASUS PRIME B550M-K
+Esta es una placa base de formato Micro-ATX diseñada para procesadores de AMD utilizando el socket AM4 y el chipset B550. Está muy bien equipada para montar tu PC, ya que incluye cuatro ranuras para memoria RAM DDR4 y te permite instalar almacenamiento ultrarrápido gracias a sus dos puertos M.2 con soporte para tecnología PCIe 4.0.
+
+2. DeepCool LS720 ARGB 360mm
+Se trata de un sistema de refrigeración líquida (AIO) de alto rendimiento con un enorme radiador de 360 mm. Para mantener las temperaturas a raya, incorpora tres ventiladores FC120 ARGB PWM de 120 mm, y su bomba de agua de cuarta generación destaca visualmente por tener un elegante diseño de espejo infinito. Además, es muy versátil, ya que es compatible con los sockets modernos como Intel LGA 1700/1200 y AMD AM5/AM4.
+
+3. Intel Core Ultra 7 (Series 2) Unlocked
+Este es un potente procesador de nueva generación basado en la arquitectura Arrow Lake y diseñado para el zócalo LGA 1851. Al ser una versión "Unlocked" (desbloqueada), te da la libertad de hacerle overclock para exprimir aún más su rendimiento. Una de sus grandes ventajas es que integra una NPU dedicada para tareas de inteligencia artificial y destaca por tener una eficiencia energética muy mejorada.
+
+4. Intel Core Ultra 5 (Series 2) Unlocked
+Estamos ante un procesador muy equilibrado de la arquitectura Arrow Lake para el zócalo LGA 1851. Orientado a la gama media-alta, es ideal tanto para gaming como para multitarea exigente. Al igual que su hermano mayor, tiene el multiplicador desbloqueado, lo que te permite ajustar y potenciar su rendimiento si te gusta el overclocking.
+
+5. Intel Core Ultra 9 (Series 2)
+Este es el procesador tope de gama de la serie Arrow Lake para el zócalo LGA 1851. Está pensado para los usuarios más entusiastas que buscan el máximo rendimiento posible, ya que te ofrece la mayor cantidad de núcleos de rendimiento y eficiencia de toda su generación, ideal para tareas ultra pesadas o el gaming más extremo.
+
+6. AMD Ryzen 9 9000 Series con 3D V-Cache
+Este brutal procesador, basado en la moderna arquitectura Zen 5 para el zócalo AM5, es una auténtica bestia para videojuegos. Su secreto radica en la tecnología 3D V-Cache, la cual apila una cantidad masiva de memoria caché L3 directamente en el chip, logrando así que los juegos alcancen las tasas de cuadros por segundo más altas del mercado.
+
+7. Gigabyte GeForce RTX 5080 GAMING OC 16G
+Esta es una impresionante tarjeta gráfica impulsada por la arquitectura NVIDIA Blackwell. Viene equipada con 16 GB de rapidísima memoria VRAM GDDR7 y un masivo sistema de refrigeración WINDFORCE 3X con tres ventiladores para mantenerla fresca. Además, cuenta con overclock de fábrica para darte un extra de potencia y soporta la última tecnología de escalado DLSS 4.
+
+8. Gigabyte GeForce RTX 5090 GAMING OC 32G
+Estamos hablando de la tarjeta gráfica insignia absoluta de NVIDIA con arquitectura Blackwell, diseñada para jugar sin problemas en resoluciones 4K e incluso 8K, o para trabajos pesadísimos de Inteligencia Artificial. Cuenta con unos increíbles 32 GB de memoria VRAM GDDR7 y está acompañada por el inmenso disipador WINDFORCE 3X que garantiza que toda esa potencia bruta se mantenga a buena temperatura.
+
+9. Cooler Master MasterCase H500
+Este es un gabinete de formato Mid-Tower que destaca muchísimo por su excelente flujo de aire. Para lograrlo, incluye de fábrica dos ventiladores frontales gigantes de 200 mm con iluminación ARGB y uno trasero de 120 mm. Físicamente luce genial, permitiéndote lucir tus componentes gracias a su panel lateral de cristal templado, y te da la opción de usar un panel frontal de malla o acrílico transparente según tu gusto.
+
+10. Sapphire PURE AMD Radeon RX 9070 XT 16GB
+Se trata de una tarjeta gráfica de muy alto rendimiento ensamblada por Sapphire para su elegante línea PURE. Cuenta con 16 GB de memoria de video y destaca muchísimo por su hermoso diseño en color blanco inmaculado, respaldado por un sistema de refrigeración de triple ventilador que garantiza excelentes temperaturas mientras juegas.
+
+11. ASUS PRIME AMD Radeon RX 9070 XT OC Edition 16GB
+Esta es una potente tarjeta gráfica de ASUS que te ofrece 16 GB de memoria VRAM GDDR6. Pertenece a la línea PRIME, lo que se traduce en un diseño muy sobrio y elegante en tonos negro y plata. Viene con un sistema de enfriamiento de tres ventiladores y, al ser una edición OC, trae un overclock aplicado desde fábrica para que obtengas más rendimiento directamente al sacarla de la caja.
+
+12. Noctua NH-D15 chromax.black
+Este es uno de los mejores disipadores por aire para procesadores del mercado. Tiene un diseño masivo de doble torre térmica y viene acompañado de dos silenciosos ventiladores NF-A15 HS-PWM de 140 mm. Lo mejor de esta edición "chromax.black" es que abandona los colores tradicionales de la marca para ofrecerte un acabado totalmente negro, desde el disipador y los heatpipes hasta los propios ventiladores.
+
+13. HyperX Predator DDR4 RGB
+Estos son módulos de memoria RAM DDR4 pensados para darte alto rendimiento con un estilo agresivo. Cuentan con un robusto disipador de aluminio en color negro que mantiene las temperaturas controladas, y en su parte superior lucen una espectacular barra de iluminación RGB dinámica que puedes sincronizar perfectamente con el software de tu placa base.
+
+14. ASUS ROG Strix Helios
+Este es un imponente gabinete de tamaño Mid a Full-Tower construido con materiales súper premium. Su chasis utiliza aluminio cepillado de alta calidad y cuenta con nada menos que tres paneles de cristal templado ahumado para que exhibas todo tu hardware. Como detalles únicos, incluye unas prácticas asas de tela para facilitar su transporte y una llamativa iluminación Aura Sync RGB integrada en su panel frontal.
+
+15. TEAMGROUP T-Force Delta RGB DDR5
+Se trata de memoria RAM de última generación DDR5 que combina gran velocidad con un diseño espectacular. Su disipador de aluminio tiene un corte geométrico y minimalista muy moderno, pero lo que más llama la atención es su iluminación RGB superior que ofrece un ángulo de visión ultra amplio de 120 grados, llenando tu PC de color.
+
+16. AMD Ryzen Threadripper 9000 Series
+Este es un procesador de categoría HEDT (para estaciones de trabajo) basado en la potente arquitectura Zen 5. Está diseñado específicamente para profesionales que necesitan un poder de cómputo colosal, como renderizado 3D masivo o manejo de servidores, ya que ofrece una cantidad brutal de núcleos y una enorme cantidad de líneas PCIe para conectar múltiples dispositivos a máxima velocidad.
+
+17. DeepCool Castle 240EX RGB
+Se trata de un sistema de refrigeración líquida de circuito cerrado (AIO) que utiliza un radiador de 240 mm y dos ventiladores de 120 mm. Su punto más destacado a nivel visual es el bloque de la bomba, el cual incorpora un precioso efecto de espejo infinito RGB, y además te permite personalizar el logo interior de DeepCool para darle un toque único a tu armado.
+
+18. ASUS ROG Maximus XII Extreme
+Esta es una placa base de formato E-ATX de la gama más alta y entusiasta de ASUS, equipada con el socket Intel LGA 1200 y el chipset Z490. Está construida sin compromisos, orientada al overclocking extremo, y utiliza componentes de altísima calidad. Un detalle increíble es que integra una pequeña pantalla OLED donde puedes monitorear temperaturas o poner animaciones personalizadas.
+
+19. Corsair Carbide Series SPEC-04 (Negro/Amarillo)
+Estamos ante un gabinete Mid-Tower con una estética muy llamativa y agresiva. Su diseño se caracteriza por un panel frontal asimétrico y angular que combina el color negro con vibrantes detalles en amarillo. Dependiendo de la versión exacta, cuenta con una ventana lateral que te permite observar el interior de tu equipo.
+
+20. Noctua NH-D15 G2
+Esta es la esperada segunda generación del rey de los disipadores por aire. Mantiene el brutal diseño de doble torre térmica pero optimiza su base de contacto y aumenta la densidad de las aletas para enfriar aún mejor. Viene equipado con dos ventiladores Noctua de 140 mm de próxima generación, manteniendo los clásicos y emblemáticos colores marrón y beige de la marca.
+
+21. DeepCool Castle 240 RGB
+Este es otro excelente sistema de refrigeración líquida AIO de DeepCool con un radiador de 240 mm. Al igual que otros modelos de la familia Castle, su principal atractivo es la bomba de agua con forma cilíndrica, que cuenta con una cubierta superior que proyecta un espectacular efecto de espejo infinito y una iluminación RGB muy inmersiva.
+
+22. Corsair Carbide Series SPEC-04 (Negro/Rojo)
+Este gabinete Mid-Tower es idéntico al modelo SPEC-04 anterior en cuanto a su formato y su distintivo diseño frontal asimétrico y angular. La única gran diferencia es su esquema de colores, ya que esta versión reemplaza los detalles amarillos por unos agresivos acentos en color rojo a lo largo de la parrilla frontal.
+
+23. ASUS ROG Ryujin III 360 ARGB Hatsune Miku Edition
+Esta es una refrigeración líquida premium de 360 mm, pero en una edición súper especial dedicada a Hatsune Miku. No solo incluye ventiladores ARGB y detalles en color turquesa inspirados en el personaje, sino que la bomba cuenta con una increíble pantalla LCD a color de 3.5 pulgadas donde puedes reproducir métricas del sistema o animaciones personalizadas de Miku.
+
+24. ASUS ROG Hyperion GR701 EVA-02 Edition
+Este monumental gabinete Full-Tower es una pieza de colección, siendo una edición especial de Evangelion basada en la Unidad-02 de Asuka. Su diseño exterior en colores rojo, negro y verde es impresionante. Posee una estructura de aluminio en forma de X, puertas batientes dobles y un espacio interior masivo capaz de albergar los sistemas de refrigeración más grandes del mercado.
+
+25. Kingston FURY Beast DDR4
+Si buscas memoria RAM DDR4 confiable y sin complicaciones, estos módulos son perfectos. Ofrecen un rendimiento excelente y sumamente estable gracias a su compatibilidad "Plug N Play". A nivel estético, cuentan con un disipador de calor de aluminio de bajo perfil en color negro que facilita su instalación bajo disipadores grandes, prescindiendo de la iluminación RGB.
+
+26. AMD Ryzen 7 9800X3D
+Este procesador con arquitectura Zen 5 para el zócalo AM5 es, sencillamente, uno de los mejores del mundo para jugar. Utiliza la revolucionaria tecnología 3D V-Cache de AMD, que le proporciona una cantidad colosal de memoria caché para que los videojuegos se ejecuten con las mayores tasas de fotogramas posibles, brindando una fluidez sin igual en resoluciones altas.
+
+27. AMD Ryzen 5 9600X
+Este chip es el rey de la gama media en la arquitectura Zen 5 (socket AM5). Generalmente equipado con 6 núcleos y 12 hilos, te ofrece un altísimo rendimiento a un precio más contenido, siendo una opción absolutamente fantástica para montar un equipo equilibrado que pueda con videojuegos modernos y tareas de productividad sin despeinarse.
+
+28. ASUS PRIME AMD Radeon RX 9060 XT OC Edition 16GB
+Esta tarjeta gráfica es una opción formidable para la gama media, ideal para jugar con fluidez en resolución 1440p. Con un generoso búfer de 16 GB de memoria, pertenece a la sobria línea PRIME de ASUS, lo que garantiza un diseño elegante y viene con overclock de fábrica para brindarte un extra de potencia al instante.
+
+29. G.Skill Trident Z Royal
+Posiblemente las memorias RAM más lujosas del mercado. Estos módulos destacan inmediatamente por su acabado pulido tipo espejo en color oro. Pero lo que las hace realmente únicas es su iluminación RGB superior, diseñada con una barra cristalina que simula diamantes o joyas, refractando la luz de una manera espectacular dentro de tu PC.
+
+30. ASUS TUF Gaming LC III 360 ARGB
+Se trata de un sistema de refrigeración líquida muy resistente y confiable de la línea TUF. Cuenta con un radiador de 360 mm acompañado de tres ventiladores ARGB optimizados para alta presión estática. El bloque de agua posee un diseño industrial robusto con la bomba integrada de bajo ruido y el logotipo de TUF elegantemente iluminado.
+
+31. ASUS TUF Gaming GeForce RTX 5070 OC Edition 12GB
+Esta potente tarjeta gráfica con arquitectura NVIDIA Blackwell te ofrece 12 GB de memoria GDDR7. Fiel a la filosofía TUF, está construida como un tanque: posee una carcasa metálica muy robusta, un backplate trasero reforzado y un eficiente sistema de refrigeración de triple ventilador Axial-tech, todo esto con overclocking de fábrica.
+
+32. Corsair Vengeance RGB RS
+Estos módulos de memoria RAM DDR4 ofrecen una combinación genial de rendimiento y estética. Están cubiertos por un atractivo disipador de aluminio anodizado en negro decorado con patrones de triángulos. En la parte superior, incorporan una iluminación RGB dinámica súper brillante dividida en 6 zonas que puedes personalizar individualmente.
+
+33. Corsair Vengeance RGB PRO
+Se trata de módulos de RAM DDR4 orientados a los amantes de la iluminación. Su disipador de perfil alto tiene pequeñas aberturas para ayudar a la disipación pasiva, pero la verdadera estrella es su inmensa barra de luz RGB multizona en el borde superior, la cual ofrece una de las iluminaciones más vívidas y fáciles de sincronizar del mercado.
+
+34. ASUS TUF Gaming GT502
+Este es un innovador gabinete Mid-Tower que utiliza un diseño de doble cámara, separando los componentes que más se calientan para mejorar el flujo de aire. Lo más llamativo es que prescinde del pilar frontal, uniendo dos paneles de cristal templado para darte una vista panorámica perfecta de tu hardware. Como extra, incorpora unas robustas asas de tela tejida que soportan hasta 30 kilos.
+
+35. ASUS PRIME B460M-A R2.0
+Esta placa base en formato Micro-ATX está diseñada para procesadores Intel de décima generación (socket LGA 1200 y chipset B460). Es una opción muy completa y económica que te proporciona cuatro ranuras para que instales tu memoria RAM DDR4, además de contar con puertos SATA y ranuras M.2 para conectar tus discos de almacenamiento rápido.
+
+36. Kingston NV2 500GB
+Este es un disco de estado sólido (SSD) en formato compacto M.2 2280 que te ofrece 500 GB de almacenamiento. Es una opción excelente para actualizar tu equipo, ya que aprovecha la interfaz PCIe 4.0 NVMe para entregarte velocidades de lectura muy rápidas de hasta 3500 MB/s, lo que hará que Windows y tus programas abran en un abrir y cerrar de ojos.
+
+37. Cooler Master MasterCase H500
+Este fantástico gabinete Mid-Tower te garantiza un flujo de aire masivo. Viene equipado desde fábrica con dos enormes ventiladores frontales RGB o ARGB de 200 mm que meten muchísimo aire frío. Además, te permite exhibir tus componentes a través de su cristal templado lateral y te da la opción de usar un panel frontal de malla para mejor ventilación.
+
+38. Corsair Vengeance LPX DDR4
+Estos módulos de memoria RAM DDR4 están diseñados pensando en el rendimiento y la compatibilidad. Su principal característica es que utilizan un disipador de calor de aluminio puro en color negro con un perfil extremadamente bajo (LPX). Esto las hace perfectas si tienes un gabinete pequeño o si usas un disipador de procesador muy grande que bloquearía memorias más altas.
+
+39. ASUS TUF Gaming GeForce RTX 5060 Ti OC Edition 8GB
+Esta es una sólida tarjeta gráfica de gama media impulsada por la arquitectura NVIDIA Blackwell y equipada con 8 GB de memoria GDDR7. Destaca por su durabilidad de grado militar y su enorme sistema de refrigeración de triple ventilador Axial-tech. Además, al ser la versión OC, viene acelerada de fábrica y soporta tecnologías revolucionarias como DLSS 4.
+
+40. ASUS ROG Maximus Z790 Hero EVA-02 Edition
+Esta placa base es una auténtica joya de coleccionista. Construida para procesadores Intel (socket LGA 1700), tiene una impresionante temática de Evangelion basada en la Unidad-02 de Asuka con colores rojos y detalles del anime. Más allá de su belleza, es una placa de gama super alta, lista para soportar memorias DDR5, tarjetas PCIe 5.0 y el overclocking más exigente.
+
+41. ASUS ROG Strix B360-F Gaming
+Esta placa base de formato ATX está pensada para los procesadores Intel de 8.ª y 9.ª generación (socket LGA 1151). Tiene todo lo que un gamer necesita: un excelente sistema de audio, un diseño agresivo con escudo I/O premontado, disipadores térmicos integrados para tus unidades M.2 y soporte para la famosa iluminación personalizable Aura Sync RGB de ASUS.
+
+42. ASUS ROG Strix B360-H Gaming
+Muy similar a su hermana de la serie F, esta placa base ATX para el socket Intel LGA 1151 y chipset B360 te ofrece una fantástica base para tu PC gaming. Resalta visualmente por sus fuertes acentos en color rojo y negro con texto cibernético impreso en la placa. Te proporciona un audio excelente con SupremeFX y cuenta con doble ranura M.2 para almacenamiento de alta velocidad.
+
+43. Samsung 970 EVO Plus 1TB
+Este es un SSD en formato M.2 NVMe que se ganó la reputación de ser uno de los discos PCIe Gen 3 más confiables y rápidos del mercado. Te ofrece 1 TB de capacidad y utiliza la tecnología V-NAND de Samsung, lo que se traduce en un rendimiento altísimo y sostenido, ideal tanto para instalar juegos pesados como para trabajar con edición de video o renderizado.
+
+44. Samsung 980 1TB
+Otro excelente SSD de formato M.2 de Samsung con 1 TB de capacidad, utilizando también la interfaz PCIe Gen 3. A diferencia del modelo EVO Plus, este disco utiliza un diseño "DRAM-less", pero lo compensa de forma inteligente usando la tecnología HMB (Host Memory Buffer) para usar una pequeña parte de la RAM de tu PC, manteniendo así un gran rendimiento a un costo más accesible.
+
+45. Kingston A400 960GB
+Esta unidad de estado sólido en formato tradicional de 2.5 pulgadas es la opción ideal si necesitas revivir una laptop o PC antigua, o simplemente si buscas gran capacidad a buen precio. Te ofrece 960 GB de espacio y utiliza la interfaz SATA 3. Aunque no es tan rápido como un M.2, es hasta 10 veces más rápido que un disco duro mecánico tradicional, acelerando increíblemente tu sistema.
